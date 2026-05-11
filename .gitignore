@@ -1,0 +1,15 @@
+# Compiled objects and binaries
+*.o
+*.out
+*.exe
+reversi
+lab8part1
+lab8part2
+
+# IDE/editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Generated/test files
+*.log
